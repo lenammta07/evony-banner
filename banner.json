@@ -1,10 +1,10 @@
 {
-  "enabled": false,
+  "enabled": true,
   "messages": [
     {
-      "enabled": false,
-      "vi": "Vi\u1EC7t Nam t\u01B0\u01A1i \u0111\u1EB9p!",
-      "en": "Beautiful Vietnam!",
+      "enabled": true,
+      "vi": "\uD83D\uDD25 \u0110\u0103ng k\u00FD b\u1EA3n quy\u1EC1n ngay h\u00F4m nay \u0111\u1EC3 \u0111\u01B0\u1EE3c c\u1ED9ng th\u00EAm 5 ng\u00E0y s\u1EED d\u1EE5ng mi\u1EC5n ph\u00ED v\u00E0o t\u1ED5ng s\u1ED1 ng\u00E0y mi\u1EC5n ph\u00ED tr\u1EA3i nghi\u1EC7m - Zalo: 0338590107",
+      "en": "\uD83D\uDD25 Register your license today to receive an additional 5 days of free usage added to your total trial period \u2013 Zalo: 0338590107",
       "repeat": 1
     },
     {
@@ -88,5 +88,5 @@
       ]
     }
   },
-  "sharedPriority": false
+  "sharedPriority": true
 }
