@@ -3,17 +3,20 @@
   "messages": [
     {
       "enabled": false,
-      "vi": "c1",
+      "vi": "Mi\u1EC5n ph\u00ED v\u0129nh vi\u1EC5n",
+      "en": "Free forever",
       "repeat": 1
     },
     {
       "enabled": false,
       "vi": "c2",
+      "en": "",
       "repeat": 1
     },
     {
       "enabled": false,
       "vi": "",
+      "en": "",
       "repeat": 1
     }
   ],
@@ -59,21 +62,24 @@
       ]
     },
     "full": {
-      "enabled": false,
+      "enabled": true,
       "messages": [
         {
-          "enabled": false,
-          "vi": "dd1",
+          "enabled": true,
+          "vi": "C\u00E1c b\u1EA1n \u0111\u00E3 \u0103n c\u01A1m ch\u01B0a?",
+          "en": "Have you eaten yet?",
           "repeat": 1
         },
         {
           "enabled": false,
           "vi": "\u01112",
+          "en": "",
           "repeat": 1
         },
         {
           "enabled": false,
           "vi": "",
+          "en": "",
           "repeat": 1
         }
       ]
