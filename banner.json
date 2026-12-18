@@ -39,10 +39,10 @@
       ]
     },
     "free": {
-      "enabled": false,
+      "enabled": true,
       "messages": [
         {
-          "enabled": false,
+          "enabled": true,
           "vi": "777",
           "repeat": 1
         },
