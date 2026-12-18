@@ -37,6 +37,26 @@
           "repeat": 1
         }
       ]
+    },
+    "free": {
+      "enabled": true,
+      "messages": [
+        {
+          "enabled": true,
+          "vi": "777",
+          "repeat": 1
+        },
+        {
+          "enabled": false,
+          "vi": "",
+          "repeat": 1
+        },
+        {
+          "enabled": false,
+          "vi": "",
+          "repeat": 1
+        }
+      ]
     }
   }
 }
