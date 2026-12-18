@@ -1,8 +1,8 @@
 {
-  "enabled": true,
+  "enabled": false,
   "messages": [
     {
-      "enabled": true,
+      "enabled": false,
       "vi": "233123132",
       "repeat": 1
     },
