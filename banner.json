@@ -3,12 +3,12 @@
   "messages": [
     {
       "enabled": true,
-      "vi": "C1",
+      "vi": "c1",
       "repeat": 1
     },
     {
       "enabled": false,
-      "vi": "",
+      "vi": "c2",
       "repeat": 1
     },
     {
@@ -19,30 +19,30 @@
   ],
   "audiences": {
     "standard": {
-      "enabled": true,
+      "enabled": false,
       "messages": [
         {
-          "enabled": true,
+          "enabled": false,
           "vi": "11",
           "repeat": 1
         },
         {
-          "enabled": true,
+          "enabled": false,
           "vi": "22",
           "repeat": 1
         },
         {
-          "enabled": true,
+          "enabled": false,
           "vi": "33",
           "repeat": 1
         }
       ]
     },
     "free": {
-      "enabled": true,
+      "enabled": false,
       "messages": [
         {
-          "enabled": true,
+          "enabled": false,
           "vi": "fre1",
           "repeat": 1
         },
@@ -58,5 +58,6 @@
         }
       ]
     }
-  }
+  },
+  "sharedPriority": true
 }
