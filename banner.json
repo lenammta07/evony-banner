@@ -19,7 +19,7 @@
   ],
   "audiences": {
     "standard": {
-      "enabled": true,
+      "enabled": false,
       "messages": [
         {
           "enabled": false,
@@ -27,7 +27,7 @@
           "repeat": 1
         },
         {
-          "enabled": true,
+          "enabled": false,
           "vi": "22",
           "repeat": 1
         },
