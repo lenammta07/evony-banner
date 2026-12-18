@@ -42,13 +42,13 @@
       "enabled": true,
       "messages": [
         {
-          "enabled": false,
-          "vi": "free1",
+          "enabled": true,
+          "vi": "fre1",
           "repeat": 1
         },
         {
-          "enabled": true,
-          "vi": "free2",
+          "enabled": false,
+          "vi": "",
           "repeat": 1
         },
         {
