@@ -39,7 +39,7 @@
       ]
     },
     "free": {
-      "enabled": true,
+      "enabled": false,
       "messages": [
         {
           "enabled": false,
@@ -47,7 +47,7 @@
           "repeat": 1
         },
         {
-          "enabled": true,
+          "enabled": false,
           "vi": "free2",
           "repeat": 1
         },
@@ -59,10 +59,10 @@
       ]
     },
     "full": {
-      "enabled": true,
+      "enabled": false,
       "messages": [
         {
-          "enabled": true,
+          "enabled": false,
           "vi": "dd1",
           "repeat": 1
         },
