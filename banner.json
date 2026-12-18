@@ -1,19 +1,19 @@
 {
-  "enabled": false,
+  "enabled": true,
   "messages": [
     {
-      "enabled": false,
-      "vi": "22222",
+      "enabled": true,
+      "vi": "212",
       "repeat": 1
     },
     {
       "enabled": false,
-      "vi": "33333",
+      "vi": "",
       "repeat": 1
     },
     {
       "enabled": false,
-      "vi": "44444",
+      "vi": "",
       "repeat": 1
     }
   ],
