@@ -19,7 +19,7 @@
   ],
   "audiences": {
     "standard": {
-      "enabled": false,
+      "enabled": true,
       "messages": [
         {
           "enabled": false,
@@ -27,7 +27,7 @@
           "repeat": 1
         },
         {
-          "enabled": false,
+          "enabled": true,
           "vi": "22",
           "repeat": 1
         },
@@ -59,15 +59,15 @@
       ]
     },
     "full": {
-      "enabled": true,
+      "enabled": false,
       "messages": [
         {
-          "enabled": true,
+          "enabled": false,
           "vi": "dd1",
           "repeat": 1
         },
         {
-          "enabled": true,
+          "enabled": false,
           "vi": "\u01112",
           "repeat": 1
         },
