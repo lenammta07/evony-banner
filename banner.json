@@ -16,5 +16,27 @@
       "vi": "44444",
       "repeat": 1
     }
-  ]
+  ],
+  "audiences": {
+    "standard": {
+      "enabled": true,
+      "messages": [
+        {
+          "enabled": true,
+          "vi": "11",
+          "repeat": 1
+        },
+        {
+          "enabled": true,
+          "vi": "22",
+          "repeat": 1
+        },
+        {
+          "enabled": true,
+          "vi": "33",
+          "repeat": 1
+        }
+      ]
+    }
+  }
 }
