@@ -1,10 +1,10 @@
 {
-  "enabled": false,
+  "enabled": true,
   "messages": [
     {
-      "enabled": false,
-      "vi": "Mi\u1EC5n ph\u00ED v\u0129nh vi\u1EC5n",
-      "en": "Free forever",
+      "enabled": true,
+      "vi": "Vi\u1EC7t Nam t\u01B0\u01A1i \u0111\u1EB9p!",
+      "en": "Beautiful Vietnam!",
       "repeat": 1
     },
     {
@@ -47,25 +47,28 @@
         {
           "enabled": false,
           "vi": "fre1",
+          "en": "",
           "repeat": 1
         },
         {
           "enabled": false,
           "vi": "free2",
+          "en": "",
           "repeat": 1
         },
         {
           "enabled": false,
           "vi": "",
+          "en": "",
           "repeat": 1
         }
       ]
     },
     "full": {
-      "enabled": true,
+      "enabled": false,
       "messages": [
         {
-          "enabled": true,
+          "enabled": false,
           "vi": "C\u00E1c b\u1EA1n \u0111\u00E3 \u0103n c\u01A1m ch\u01B0a?",
           "en": "Have you eaten yet?",
           "repeat": 1
@@ -85,5 +88,5 @@
       ]
     }
   },
-  "sharedPriority": false
+  "sharedPriority": true
 }
