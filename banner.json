@@ -1,8 +1,8 @@
 {
-  "enabled": true,
+  "enabled": false,
   "messages": [
     {
-      "enabled": true,
+      "enabled": false,
       "vi": "Vi\u1EC7t Nam t\u01B0\u01A1i \u0111\u1EB9p!",
       "en": "Beautiful Vietnam!",
       "repeat": 1
@@ -88,5 +88,5 @@
       ]
     }
   },
-  "sharedPriority": true
+  "sharedPriority": false
 }
