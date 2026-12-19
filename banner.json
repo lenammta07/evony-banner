@@ -22,21 +22,24 @@
   ],
   "audiences": {
     "standard": {
-      "enabled": false,
+      "enabled": true,
       "messages": [
         {
-          "enabled": false,
-          "vi": "11",
+          "enabled": true,
+          "vi": "APP hay gi\u1EDBi thi\u1EC7u b\u1EA1n b\u00E8 ngay!",
+          "en": "Refer friends via the app now!",
           "repeat": 1
         },
         {
           "enabled": false,
           "vi": "22",
+          "en": "",
           "repeat": 1
         },
         {
           "enabled": false,
           "vi": "33",
+          "en": "",
           "repeat": 1
         }
       ]
