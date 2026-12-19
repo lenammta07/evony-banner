@@ -1,8 +1,8 @@
 {
-  "enabled": true,
+  "enabled": false,
   "messages": [
     {
-      "enabled": true,
+      "enabled": false,
       "vi": "\uD83D\uDD25 \u0110\u0103ng k\u00FD b\u1EA3n quy\u1EC1n ngay h\u00F4m nay \u0111\u1EC3 \u0111\u01B0\u1EE3c nh\u00E2n \u0111\u00F4i s\u1ED1 ng\u00E0y s\u1EED d\u1EE5ng mi\u1EC5n ph\u00ED c\u00F2n l\u1EA1i - Zalo: 0338590107",
       "en": "\uD83D\uDD25 Register your license today to double your remaining days of free usage \u2013 Zalo: 0338590107",
       "repeat": 1
@@ -22,10 +22,10 @@
   ],
   "audiences": {
     "standard": {
-      "enabled": false,
+      "enabled": true,
       "messages": [
         {
-          "enabled": false,
+          "enabled": true,
           "vi": "APP hay gi\u1EDBi thi\u1EC7u b\u1EA1n b\u00E8 ngay!",
           "en": "Refer friends via the app now!",
           "repeat": 1
@@ -68,10 +68,10 @@
       ]
     },
     "full": {
-      "enabled": false,
+      "enabled": true,
       "messages": [
         {
-          "enabled": false,
+          "enabled": true,
           "vi": "APP hay gi\u1EDBi thi\u1EC7u b\u1EA1n b\u00E8 ngay!",
           "en": "Refer friends via the app now!",
           "repeat": 1
@@ -91,10 +91,10 @@
       ]
     },
     "trial": {
-      "enabled": false,
+      "enabled": true,
       "messages": [
         {
-          "enabled": false,
+          "enabled": true,
           "vi": "\uD83D\uDD25 \u0110\u0103ng k\u00FD b\u1EA3n quy\u1EC1n ngay h\u00F4m nay \u0111\u1EC3 \u0111\u01B0\u1EE3c nh\u00E2n \u0111\u00F4i s\u1ED1 ng\u00E0y s\u1EED d\u1EE5ng mi\u1EC5n ph\u00ED tr\u1EA3i nghi\u1EC7m c\u00F2n l\u1EA1i - Zalo: 0338590107",
           "en": "\uD83D\uDD25 Register your license today to double the number of remaining days of your free trial \u2013 Zalo: 0338590107",
           "repeat": 1
@@ -114,5 +114,5 @@
       ]
     }
   },
-  "sharedPriority": true
+  "sharedPriority": false
 }
