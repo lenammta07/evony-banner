@@ -46,7 +46,7 @@
       "messages": [
         {
           "enabled": false,
-          "vi": "fre1",
+          "vi": "",
           "en": "",
           "repeat": 1
         },
@@ -65,12 +65,12 @@
       ]
     },
     "full": {
-      "enabled": false,
+      "enabled": true,
       "messages": [
         {
-          "enabled": false,
-          "vi": "C\u00E1c b\u1EA1n \u0111\u00E3 \u0103n c\u01A1m ch\u01B0a?",
-          "en": "Have you eaten yet?",
+          "enabled": true,
+          "vi": "APP hay gi\u1EDBi thi\u1EC7u b\u1EA1n b\u00E8 ngay!",
+          "en": "Refer friends via the app now!",
           "repeat": 1
         },
         {
